@@ -1,0 +1,22 @@
+[project]
+name = "nut-locate"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "tonyddg", email = "799052200@qq.com" }
+]
+requires-python = ">=3.10"
+dependencies = [
+    "sapien",
+    "numpy",
+    "opencv-python",
+    "matplotlib"
+]
+
+[project.scripts]
+nut-locate = "nut_locate:main"
+
+[build-system]
+requires = ["uv_build>=0.9.6,<0.10.0"]
+build-backend = "uv_build"
